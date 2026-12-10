@@ -2,7 +2,7 @@
 
 Ultimo aggiornamento: 26 novembre 2026
 
-Sky Album Gallery ("l'app") è sviluppata da Angelo Carfora. Questa informativa spiega come l'app tratta i tuoi dati.
+SkyAlbum Gallery ("l'app") è sviluppata da Angelo Carfora. Questa informativa spiega come l'app tratta i tuoi dati.
 
 ## Dati raccolti
 L'app **non raccoglie, non invia e non condivide** dati personali. Non usa account dello sviluppatore, server propri, analisi statistiche o pubblicità.
