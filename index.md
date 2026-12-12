@@ -1,4 +1,4 @@
-# Privacy Policy – Sky Album Gallery
+# Privacy Policy – SkyAlbum Gallery
 
 Ultimo aggiornamento: 26 novembre 2026
 
